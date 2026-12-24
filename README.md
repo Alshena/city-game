@@ -4,8 +4,6 @@ A 3D open-world browser game set in Manila. Drive jeepneys, finish missions, bui
 
 **Play here:** https://alshena.github.io/city-game/
 
-Made by Alshena.
-
 ## How to play
 
 1. Open the link and tap the screen to start.
